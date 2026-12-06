@@ -5,8 +5,8 @@ document.addEventListener('click', (e) => {
     return;
   }
 
-  const wall = document.querySelector('div');
-  const spider = document.querySelector('img');
+  const wall = document.querySelector('.wall');
+  const spider = document.querySelector('.spider');
 
   const coords = wall.getBoundingClientRect();
 
