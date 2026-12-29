@@ -3,7 +3,7 @@
 const wall = document.querySelector('.wall');
 const spider = wall.querySelector('.spider');
 
-document.addEventListener('click', (e) => {
+wall.addEventListener('click', (e) => {
   const rect = wall.getBoundingClientRect();
   const clickX = e.clientX - rect.left - wall.clientLeft;
   const clickY = e.clientY - rect.top - wall.clientTop;
