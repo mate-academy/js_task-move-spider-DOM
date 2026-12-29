@@ -18,6 +18,14 @@ document.addEventListener('click', (e) => {
     return;
   }
 
-  spider.style.left = `${x - wallObj.left - wall.clientLeft - spider.clientWidth}px`;
-  spider.style.top = `${y - wallObj.top - wall.clientTop - spider.clientHeight}px`;
+  let spiderLeft = x - wallObj.left - wall.clientLeft - spider.clientWidth / 2;
+  let spiderTop = y - wallObj.top - wall.clientTop - spider.clientHeight / 2;
+
+  spiderLeft = Math.max(0, spiderLeft);
+  spiderLeft = Math.min(wall.clientWidth - spider.clientWidth, spiderLeft);
+  spiderTop = Math.max(0, spiderTop);
+  spiderTop = Math.min(wall.clientHeight - spider.clientHeight, spiderTop);
+
+  spider.style.left = `${spiderLeft}px`;
+  spider.style.top = `${spiderTop}px`;
 });
