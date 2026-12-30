@@ -27,6 +27,4 @@ wall.addEventListener('click', (e) => {
   spider.style.left = `${Math.max(0, Math.min(x, maxX))}px`;
   spider.style.top = `${Math.max(0, Math.min(y, maxY))}px`;
 
-  spider.style.left = `${spiderLeft}px`;
-  spider.style.top = `${spiderTop}px`;
 });
